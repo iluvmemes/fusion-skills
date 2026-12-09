@@ -18,4 +18,6 @@ For a new part, build the broadest face with a known construction first. Reserve
 
 Verify the requested outcomes separately. For **fit**, compare the edited section and mating interface with their datums. For **surface quality**, inspect reflections across the seam and combs through any suspect face. For **closure and thickness**, confirm body type, expected openings, wall direction, and measured wall through the tight return. Report where you checked, what changed, and what remains unverified.
 
+For a housing with a through-grip, use the [worked steam iron example](references/steam-iron.md) to plan both trim regions, recover a failed return loft, and verify the opening with material and clearance checks.
+
 For source attribution, evidence limits, or an additional example, consult the [tutorial index](references/tutorials.md).

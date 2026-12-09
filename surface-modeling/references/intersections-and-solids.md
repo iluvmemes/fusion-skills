@@ -6,6 +6,8 @@ In the iron, Kevin Kennedy extends construction geometry beyond the silhouette. 
 
 **Use this for** an edge determined by two parent shapes. Give each sheet enough extent to cross along the entire intended seam. Select the cutting tool and inspect the highlighted regions before accepting Trim. Keep a cutter available if another feature depends on it. If a boundary is already a measured mating edge, preserve that datum when extending the disposable side.
 
+For a through-handle, verify both trimmed rims before building the return. Select the enclosed material using points you expect inside and outside. After closing the solid, check a clear line through the opening and a second line through nearby material. See the [steam iron build and measured checks](steam-iron.md).
+
 A second [example of extending a cutter](https://www.youtube.com/watch?v=39dbn84yjQk&t=225s) illustrates a reusable cutter. Kennedy derives a sheet from an existing face and extends it through the work. The transferable idea is to reuse one geometric reference across related trims. See the [creator's companion text](https://productdesignonline.com/surface-modeling-a-knife-blade-in-fusion-360/).
 
 ## Pick the operation from the required result

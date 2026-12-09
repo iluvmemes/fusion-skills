@@ -1,6 +1,6 @@
 # Tutorial index
 
-The 19 individually listed lessons were reviewed against their English transcripts. Links into videos mark a creator chapter or the relevant passage in the narration. Some captions are auto-generated. Modeling checks suggested in the guides are separate from the results reported by the instructors. None of these examples has been independently reproduced in Fusion for this collection.
+The 19 individually listed lessons were reviewed against their English transcripts. Links into videos mark a creator chapter or the relevant passage in the narration. Some captions are auto-generated. Modeling checks suggested in the guides are separate from the results reported by the instructors. The [steam iron](steam-iron.md) has also been built and checked independently in Fusion using proportions estimated from the references. The other 18 lessons have transcript evidence only for their tutorial builds.
 
 | Tutorial | Evidence reviewed | Where it helps |
 |---|---|---|
