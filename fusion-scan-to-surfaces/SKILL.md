@@ -3,7 +3,7 @@ name: fusion-scan-to-surfaces
 description: Rebuild or repair Autodesk Fusion surfaces from a scan or reference mesh. Use for housing profiles, creased returns, seams between shells, or faceted and rippled highlights where the original shape and mating clearances matter.
 ---
 
-# Rebuild a scanned cover in Fusion
+# Reverse-engineer surfaces in Fusion
 
 Use the mesh as a dimensional reference. Decide which faces meet at each important edge before sketching. For example, a perimeter wall, a crown and a raised panel each need different evidence: the wall needs a spatial boundary and a direction, the crown needs a transverse profile, and the panel needs both its own face and the boundary where it meets the crown.
 
@@ -11,8 +11,14 @@ The linked demonstration rebuilds a long, approximately symmetric cover. It star
 
 For an existing reconstruction, start at the affected interface. Keep the original mesh in assembly position. A separated mesh island can identify which skin a section or ray hits when several layers overlap. Verify that hit against the original. Use a prior accepted CAD revision as the reference for an authored surface with no mesh counterpart, and label that comparison separately.
 
-- To close a recess or join shells, use [Diagnose and stitch a local interface](references/local-interfaces.md). It covers buried edges, shaped returns, intentional openings and how to prove which seams closed.
-- To repair a facet or wandering reflection, use [Diagnose and fair a visible surface](references/surface-fairing.md). It covers slope changes within and between faces, profile checks and clearance after fairing.
+- To reuse a proven detail, close a recess or join shells, use [Diagnose and stitch a local interface](references/local-interfaces.md). It covers isolating retained faces, matching trim curves and proving which seams closed.
+- To repair a facet or wandering reflection, use [Diagnose and fair a visible surface](references/surface-fairing.md). For a tight roll beside a broad skin, see [Choose the extent of a replacement](references/surface-fairing.md#choose-the-extent-of-a-replacement).
+
+## Plan the surfaces before fitting
+
+Mark each important boundary as a fixed datum, intentional crease, smooth join or open edge. Trace the boundaries on both sides of a narrow feature. A bevel may need two distinct rails even when it appears as one line in a view. Use section changes and the intended fit to decide where one surface ends and the next begins. Mesh triangle edges and existing CAD face divisions are evidence to investigate.
+
+Keep a repeatable baseline for each suspect area. Record the source point or section, the retained geometry, the measurement direction and a view that exposes the defect. Check **profile fit**, **reflection quality** and **seam topology** separately before adding dependent features. A smaller point error can coincide with a worse reflection. When a trial fails, return to the last sound feature and confirm what remains in the timeline before retrying.
 
 ## Fit from a clean section and build from the actual datum
 
