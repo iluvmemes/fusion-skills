@@ -6,7 +6,7 @@ In the iron, Kevin Kennedy extends construction geometry beyond the silhouette. 
 
 **Use this for** an edge determined by two parent shapes. Give each sheet enough extent to cross along the entire intended seam. Select the cutting tool and inspect the highlighted regions before accepting Trim. Keep a cutter available if another feature depends on it. If a boundary is already a measured mating edge, preserve that datum when extending the disposable side.
 
-A second [Extend example at 4:30](https://www.youtube.com/watch?v=39dbn84yjQk&t=270s) illustrates a reusable cutter. Kennedy derives a sheet from an existing face and extends it through the work. The transferable idea is to reuse one geometric reference across related trims. See the [creator's companion text](https://productdesignonline.com/surface-modeling-a-knife-blade-in-fusion-360/).
+A second [example of extending a cutter](https://www.youtube.com/watch?v=39dbn84yjQk&t=225s) illustrates a reusable cutter. Kennedy derives a sheet from an existing face and extends it through the work. The transferable idea is to reuse one geometric reference across related trims. See the [creator's companion text](https://productdesignonline.com/surface-modeling-a-knife-blade-in-fusion-360/).
 
 ## Pick the operation from the required result
 
@@ -26,7 +26,16 @@ If the preview shows no trim region, start with the [train cab diagnosis](qualit
 - **Fade a rib into a skin.** On the [paddle](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=1971s), a rib profile deliberately overlaps the skin so it does not merely graze it and leave a sliver. Tallis [splits with the far face](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=2351s) and joins the retained pieces. Size any overlap for the actual part and inspect a section at the runout.
 - **Check surface orientation.** The [intermediate surfacing lesson](https://www.youtube.com/watch?v=39dbn84yjQk&t=314s) and [spoon](https://www.youtube.com/watch?v=hIIT2WPEnuk&t=847s) use the front/back shading to spot a reversed sheet. Use Reverse Normal if its direction is wrong. Verify which side will receive thickness. Flipping a normal cannot close an open boundary.
 
+## Isolate a wall that will not thicken
+
+1. Fix the reference side. For a specified wall on an open Form, finish the Form and use Surface Thicken on the resulting skin. For a closed solid with a face to open, consider Shell. [Form Thicken](https://help.autodesk.com/view/fusion360/ENU/?contextId=FORM-THICKEN-CMD) approximates thickness on the control cage. Use the BRep operations when the wall dimension controls fit.
+2. Confirm the preview grows in the permitted direction. Try a surface Offset at the **full required distance** on the suspect return, then on its neighboring faces. Turn off Chain Selection to narrow the test. A smaller trial distance can help locate a limit. Restore the specified distance before judging the part. See [Offset selection](https://help.autodesk.com/view/fusion360/ENU/?contextId=SURFACE-OFFSET-CMD) and [Thicken limits](https://help.autodesk.com/view/fusion360/ENU/?contextId=SLD-THICKEN).
+3. Inspect a section normal to the return. On a circular bend, an offset toward its center collapses at the radius. Elsewhere, two individually valid offset regions can run into each other across a narrow channel, or a short trimmed face can disappear. Passing individual offset tests isolates the problem to investigate next. It does not prove that the complete wall can be made.
+4. Widen the bend, move a blend boundary, or rebuild the offending trim only where fit and styling allow. If both the fixed envelope and required wall prevent the change, report the conflict. Retry the complete wall, confirm it is a solid, and measure the wall normal to the skin through the repaired region. Also recheck the mating datum and available clearance.
+
 ## Repair the operation that failed
+
+**A Patch has no preview.** Walk its perimeter with chaining disabled if auto-selection takes a branch. In the [train-cab rear closure](https://www.youtube.com/watch?v=LvH9QvdAKWQ&t=1474s), omitting one short segment leaves the boundary open. Select every segment and check that the loop closes in 3D before relaxing any continuity condition.
 
 **An imported skin has a hole.** In [Surface Modeling 101](https://www.youtube.com/watch?v=HmgwKewMcw8&t=1170s), free edges locate the missing three-sided region. A tangent Patch on every edge fails. A connected Patch succeeds and can be stitched into a solid. Use Connected as a diagnostic when the boundary loop appears complete. If smooth continuity is required there, closure alone is insufficient. Rework the support or edge conditions and check the reflection.
 

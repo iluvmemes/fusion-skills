@@ -12,6 +12,12 @@ First decide whether the edge is meant to be sharp, tangent, or curvature-contin
 
 For a ripple *within* a patch, inspect sections across the ripple. In the paddle lesson, Tallis [displays surface curvature combs at 22:28](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=1348s) and [edits the profile at 24:12](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=1452s). Compare the before and after in the same section and view. Zebra stripes and combs reveal different defects. Neither measures clearance to another part.
 
+## Diagnose a mirrored seam
+
+First check that the half-skin ends on the mirror plane along the whole seam. Then take a section across the seam, perpendicular to its local direction and containing the mirror-plane normal. For an ordinary smooth crossing, the section tangent at the seam must point perpendicular to the mirror plane. If it approaches obliquely, the mirrored endpoints can coincide exactly while the tangents form a visible corner. Check this at the tight corner and at another station. Preserve any intentional crease.
+
+The [case tutorial distinguishes the mirrored neighbor from a construction face](https://www.youtube.com/watch?v=BFHaQGhxURs&t=819s). Constrain the section to the intended crossing direction, then mirror the result and inspect the reflection and combs on both sides. A matching tangent at one station establishes neither curvature continuity nor fairness along the whole seam.
+
 ## Ease a curved region into a plane
 
 [Smoother Transitions to Flat Surfaces](https://www.youtube.com/watch?v=BFHaQGhxURs) identifies control-point splines as its approach. For a section perpendicular to the join, the tangent at the endpoint should follow the flat if G1 is required. For a G2 transition into a plane, curvature must also approach zero at that endpoint. Inspect the section's curvature comb for an abrupt jump or an overshoot just before the flat. Then inspect the reflection across the completed surface.

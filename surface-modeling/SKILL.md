@@ -5,15 +5,17 @@ description: Plan, build, troubleshoot, and inspect curved surfaces in Autodesk 
 
 # Surface Modeling
 
-Start with the shape the user needs to preserve. Identify fixed interfaces, defining silhouettes and cross-sections, intentional creases, and seams that should carry a smooth reflection. Establish whether the deliverable is an open skin, a closed solid, or a wall of specified thickness. Those choices determine which edges must meet and what counts as a successful result.
+Start by identifying what must survive an edit. It may be the mating plane, a silhouette, a measured section, a crease, or a reflection across a seam. Establish whether the result is an open skin, closed solid, or wall of specified thickness, and which side may move. Use the actual part geometry and specified tolerances for fit. A canvas is useful for shape intent.
 
 | Modeling decision | Read |
 |---|---|
 | How can two views define one editable edge? When should a Patch use interior sections, or a Loft use a rail or centerline? | [Sketches, patches, and lofts](references/curves-and-patches.md) |
-| How do I copy a mating face, split a solid with a sheet, repair a missing face, or close a skin? | [Intersections, trims, and solids](references/intersections-and-solids.md) |
+| How do I close or repair a skin, copy a mating face, or isolate a failed inward wall? | [Intersections, trims, and solids](references/intersections-and-solids.md) |
 | How do I ease into a flat, diagnose a highlight, or recover a fillet without losing its dependents? | [Surface quality and troubleshooting](references/quality-and-repair.md) |
 | Where should a T-Spline loop turn or end? When should I keep a non-quad, move a star point, or change edge spacing? | [T-Spline topology](references/form-topology.md) |
 
-Choose the simplest construction that preserves the controlling geometry. For a local defect, identify the first sketch, surface, or downstream feature where it appears. After the change, inspect the same section or reflection and recheck any neighboring seam or fit dimension affected by the edit. Report what was checked on the actual body and any acceptance criterion still unverified.
+For a new part, build the broadest face with a known construction first. Reserve room for blends and check a difficult corner or return at the required wall thickness before adding detail. For an existing part, save a comparison section or view of the protected geometry. Locate the first sketch, surface, or feature where the defect appears and make the smallest edit that addresses it.
+
+Verify the requested outcomes separately. For **fit**, compare the edited section and mating interface with their datums. For **surface quality**, inspect reflections across the seam and combs through any suspect face. For **closure and thickness**, confirm body type, expected openings, wall direction, and measured wall through the tight return. Report where you checked, what changed, and what remains unverified.
 
 For source attribution, evidence limits, or an additional example, consult the [tutorial index](references/tutorials.md).

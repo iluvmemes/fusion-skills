@@ -28,6 +28,10 @@ A boundary curve supplies a position. Sometimes the missing input is the *surfac
 
 If the guide curve itself undulates, inspect its points and tangents before adding more geometry. The paddle lesson covers [spline placement at 4:48](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=288s) and [handle adjustment at 6:54](https://www.youtube.com/watch?v=R4SPZHPvqzM&t=414s). Preserve points that encode a real landmark or direction change.
 
+## Isolate a rail that looks connected in one view
+
+Hide all but the rail and profiles. For each station, get the actual rail crossing with Sketch Intersect. If the rail was created after the profile, make a temporary diagnostic sketch on the same plane at a timeline position where both exist. Project the profile there and intersect the rail. Editing the earlier profile sketch rolls the timeline back before the rail exists. Confirm the point lies **on the profile curve**, including at intermediate stations. A point inside the filled profile is insufficient. If a station misses, constrain the controlling sketch to the intersection in a direction that preserves the design dimensions. Avoid creating a circular reference between the rail and the profile. Preview with one rail, then restore others individually. A centerline changes how the sections travel and is appropriate only if that is the intended control. See the [Surface Loft rail requirements](https://help.autodesk.com/cloudhelp/ENU/Fusion-Patch/files/SFC-REF-LOFT-DLG.htm).
+
 ## Keep the final outline independent of the loft
 
 A twisted preview can originate in the sections themselves. In the [spoon handle](https://www.youtube.com/watch?v=hIIT2WPEnuk&t=760s), Kennedy puts a section at the start of the bend, centers it on the side profile, and gives it the same width as the rear section. He lofts a broad strip, then uses the plan outline to trim its width. When a handle has to taper and bend, this separates two edits that otherwise compete. Change the bend or bowl depth and check that the dependent shape updates, as in the [spoon edit test](https://www.youtube.com/watch?v=hIIT2WPEnuk&t=920s).

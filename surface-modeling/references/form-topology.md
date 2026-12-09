@@ -41,6 +41,10 @@ CAD Build Fly RC [compares a Surface Loft with a Form Loft from the same section
 3. Inspect the cage in Box or Control Frame and the reflection in Smooth display. If the cage looks evenly spaced but the smooth surface bunches, **Make Uniform** can relax the shape. It can also move a surface that already fits. Compare a copy or saved version before accepting it and recheck the critical section. Use [zebra stripes or curvature combs](quality-and-repair.md) when a highlight matters.
 4. If several new loops exist solely to hold an exact cutout or fixed-radius detail, consider finishing the broad Form and building that detail with Surface or Solid features. The [Five Rules lesson at 18:22](https://www.youtube.com/watch?v=v5tPnXTjewc&t=1102s) discusses this choice. Keep the simpler cage available if the overall shape may change.
 
+## Preserve symmetry through a local edit
+
+For an already symmetric body, Mirror – Internal relates the existing sides. For a modeled half, Mirror – Duplicate creates the opposite half from a plane. The [topology tutorial compares these cases](https://www.youtube.com/watch?v=BAQgvASaOPg&t=522s). If the halves must become one connected cage, inspect the center boundary and the Weld option. A mirrored copy can look joined while its center vertices are still separate. After the local edit, check the far side, the center reflection, and Finish Form. See [Fusion's symmetry tools](https://help.autodesk.com/cloudhelp/ENU/Fusion-Sculpt/files/FRM-SYMMETRY-TOOLS.htm).
+
 ## Refine a cage without losing the approved shape
 
 | Decision | Evidence and check |
