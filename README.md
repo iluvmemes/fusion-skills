@@ -1,7 +1,7 @@
 # Fusion Skills
 
-A collection of skills for Autodesk Fusion. The first, [Surface Modeling](surface-modeling/SKILL.md), is in development.
+Practical skills for Autodesk Fusion. Start with [Surface Modeling](surface-modeling/SKILL.md) to choose a construction method, diagnose a failed feature, or inspect the quality of a curved face.
 
-We are collecting lessons from YouTube tutorials on surface strategy, quality checks, troubleshooting, retopology, and organic or complex forms. Each note will link to the moment a modeling decision is made and describe how the author checks the result.
+The [tutorial index](surface-modeling/references/tutorials.md) lists the sources and what was reviewed. The notes link to creator chapters, transcripts, and Fusion Help. They document techniques to try and checks to run. No example has yet been independently reproduced in Fusion for this repository.
 
-To add a tutorial, copy the [note template](surface-modeling/references/tutorial-note-template.md) into the same directory and name it for the technique. Link the finished note from the skill under the modeling problem it helps solve.
+To contribute a lesson, use the [note template](surface-modeling/references/tutorial-note-template.md). Identify the modeling decision, the evidence for it, and where the technique stops being useful.

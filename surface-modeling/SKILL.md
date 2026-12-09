@@ -1,12 +1,19 @@
 ---
 name: surface-modeling
-description: Build and consult tutorial notes on Autodesk Fusion surface modeling, including patch layout, surface quality, troubleshooting, and retopology for organic or complex shapes.
+description: Plan, build, troubleshoot, and inspect curved surfaces in Autodesk Fusion. Use for reference sketches, patch and loft strategy, trimming and stitching, continuity across seams, and T-Spline forms or mesh-guided resurfacing.
 ---
 
 # Surface Modeling
 
-This skill is collecting its first tutorials. No tutorial-derived techniques have been documented yet.
+Start with the shape the user needs to preserve. Identify fixed interfaces, defining silhouettes and cross-sections, intentional creases, and seams that should carry a smooth reflection. Establish whether the deliverable is an open skin, a closed solid, or a wall of specified thickness. Those choices determine which edges must meet and what counts as a successful result.
 
-When adding a source, use the [tutorial note template](references/tutorial-note-template.md). Capture the decision that changed the model, the conditions that made it appropriate, and the evidence used to judge the result. For example, if a creator moves a patch boundary to fix a visible ripple, record where the boundary was, what changed, and how the creator inspected that area afterward.
+| Modeling decision | Read |
+|---|---|
+| How can two views define one editable edge? When should a Patch use interior sections, or a Loft use a rail or centerline? | [Sketches, patches, and lofts](references/curves-and-patches.md) |
+| Where should adjacent surfaces end? How do I recover a missing trim region or close the body? | [Intersections, trims, and solids](references/intersections-and-solids.md) |
+| Why does a highlight kink, a flat transition ripple, or a downstream fillet fail? | [Surface quality and troubleshooting](references/quality-and-repair.md) |
+| When is a T-Spline cage useful, and what changes when fitting one to a mesh? | [Forms and mesh-guided resurfacing](references/forms-and-retopology.md) |
 
-When applying a note, compare its starting geometry, required continuity, and fit constraints with the current model. Keep the creator's demonstration, your interpretation, and any independent Fusion test distinguishable.
+Choose the simplest construction that preserves the controlling geometry. For a local defect, identify the first sketch, surface, or downstream feature where it appears. After the change, inspect the same section or reflection and recheck any neighboring seam or fit dimension affected by the edit. Report what was checked on the actual body and any acceptance criterion still unverified.
+
+For source attribution, evidence limits, or an additional example, consult the [tutorial index](references/tutorials.md).
