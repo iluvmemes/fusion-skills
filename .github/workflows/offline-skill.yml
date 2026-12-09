@@ -1,0 +1,17 @@
+name: Offline skill package
+on:
+  pull_request:
+    paths:
+      - 'surface-modeling/**'
+      - 'tests/check_offline_skill.py'
+      - '.github/workflows/offline-skill.yml'
+permissions:
+  contents: read
+jobs:
+  check-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 tests/check_offline_skill.py
