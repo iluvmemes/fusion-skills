@@ -1,6 +1,6 @@
 ---
 name: surface-modeling
-description: Plan, build, troubleshoot, and inspect curved surfaces in Autodesk Fusion. Use for reference sketches, patch and loft strategy, trimming and stitching, continuity across seams, and T-Spline forms or mesh-guided resurfacing.
+description: Plan, build, troubleshoot, and inspect curved surfaces in Autodesk Fusion. Use for reference sketches, patch and loft strategy, trimming and stitching, continuity across seams, and T-Spline topology, including face density, edge flow, and star or T-point placement.
 ---
 
 # Surface Modeling
@@ -12,7 +12,7 @@ Start with the shape the user needs to preserve. Identify fixed interfaces, defi
 | How can two views define one editable edge? When should a Patch use interior sections, or a Loft use a rail or centerline? | [Sketches, patches, and lofts](references/curves-and-patches.md) |
 | Where should adjacent surfaces end? How do I recover a missing trim region or close the body? | [Intersections, trims, and solids](references/intersections-and-solids.md) |
 | Why does a highlight kink, a flat transition ripple, or a downstream fillet fail? | [Surface quality and troubleshooting](references/quality-and-repair.md) |
-| When is a T-Spline cage useful, and what changes when fitting one to a mesh? | [Forms and mesh-guided resurfacing](references/forms-and-retopology.md) |
+| Where should a T-Spline loop turn or end? When should I keep a non-quad, move a star point, or change edge spacing? | [T-Spline topology](references/form-topology.md) |
 
 Choose the simplest construction that preserves the controlling geometry. For a local defect, identify the first sketch, surface, or downstream feature where it appears. After the change, inspect the same section or reflection and recheck any neighboring seam or fit dimension affected by the edit. Report what was checked on the actual body and any acceptance criterion still unverified.
 
