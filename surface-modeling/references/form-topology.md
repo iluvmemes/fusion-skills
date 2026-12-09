@@ -10,6 +10,10 @@ For a housing, trace where a shoulder begins, turns a corner, and fades into the
 
 **Add faces when you can name the missing control.** First try moving or sliding an existing row and inspect both silhouettes in Smooth display. If that move fixes the shoulder but disturbs the rim, a local division can separate the two edits. A row of coplanar faces in a deliberately flat region may add nothing. Keep exact planar interfaces when the part requires them. See [the density comparison at 2:30](https://www.youtube.com/watch?v=v5tPnXTjewc&t=150s) and [Learn It!'s span-face demonstration](https://www.youtube.com/watch?v=N9Ztjw5QXic).
 
+## Choose which edits the loft should support
+
+CAD Build Fly RC [compares a Surface Loft with a Form Loft from the same sections](https://www.youtube.com/watch?v=M63Gg6NuiUM&t=491s). Choose the surface feature when revisions should follow named profiles and rails. Choose the [Form Loft](https://help.autodesk.com/view/fusion360/ENU/?contextId=FORM-LOFT-CMD) when a designer needs to move part of the skin with Edit Form. In the [local edit demonstration](https://www.youtube.com/watch?v=M63Gg6NuiUM&t=673s), moving a vertex initially affects too wide a region. An extra edge limits the spread. Removing it later also changes the smooth shape. Check the neighboring silhouette after either edit.
+
 ## Know what you are counting
 
 | Feature | How to recognize it | Why it matters |
@@ -36,3 +40,14 @@ For a housing, trace where a shoulder begins, turns a corner, and fades into the
 2. Where a partial row meets the main grid, inspect whether Fusion interprets the junction as intended. [Repair Body supports local star/T-junction conversion](https://help.autodesk.com/cloudhelp/ENU/Fusion-Sculpt/files/FRM-UTILITIES.htm) by clicking the point where that change is valid. The [faucet example at 12:01](https://www.youtube.com/watch?v=BAQgvASaOPg&t=721s) shows why a visually poor result can escape AutoRepair. Compare one change at a time. A nearby junction can react to the edit.
 3. Inspect the cage in Box or Control Frame and the reflection in Smooth display. If the cage looks evenly spaced but the smooth surface bunches, **Make Uniform** can relax the shape. It can also move a surface that already fits. Compare a copy or saved version before accepting it and recheck the critical section. Use [zebra stripes or curvature combs](quality-and-repair.md) when a highlight matters.
 4. If several new loops exist solely to hold an exact cutout or fixed-radius detail, consider finishing the broad Form and building that detail with Surface or Solid features. The [Five Rules lesson at 18:22](https://www.youtube.com/watch?v=v5tPnXTjewc&t=1102s) discusses this choice. Keep the simpler cage available if the overall shape may change.
+
+## Refine a cage without losing the approved shape
+
+| Decision | Evidence and check |
+|---|---|
+| Should the next insertion preserve the current skin? | [Part 12 compares Simple and Exact subdivision](https://www.youtube.com/watch?v=cIa52GRaDIk&t=1146s). Simple can change the smooth shape. Exact preserves it at insertion and can introduce extra rows. For an approved fit, save a coarse copy, try the insertion locally, and compare the critical section. Subdividing the whole body makes later silhouette edits harder. |
+| Does a local bump need another row? | In the [gauge pod](https://www.youtube.com/watch?v=kkzzY20ItjM&t=892s), the author removes a redundant row and inspects the smooth view before rebuilding the crease. In the [topology overview](https://www.youtube.com/watch?v=BAQgvASaOPg&t=650s), accidentally edited vertex tangent handles can be relinked. Check those two causes before increasing density. Preserve intentionally adjusted handles at a mating surface. |
+| Is the bevel ready for thickness? | [Part 56](https://www.youtube.com/watch?v=XD-ZO0BaWzQ&t=478s) distinguishes the bevel offset from its crown. Offset determines the spread of the new rows. Increasing crown tightens the transition and may leave too little room for an inward wall. Check a section at the intended wall thickness before refining the surrounding cage. |
+| Does a clean-looking edit convert? | In [Part 3](https://www.youtube.com/watch?v=oW5t-Q6L33A&t=486s), a local division isolates the edit, yet Finish Form flags a problem. Inspect the indicated corner in the cage. The instructor tries Make Uniform and converts again. Recheck shape and fit after any relaxation. |
+
+The [Five Rules backup example](https://www.youtube.com/watch?v=v5tPnXTjewc&t=978s) preserves a low-density version before detailing. This is particularly useful when a silhouette has been approved and later edits inside the same Form feature would be difficult to unwind individually.
