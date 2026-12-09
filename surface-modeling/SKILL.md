@@ -5,6 +5,8 @@ description: Plan, build, troubleshoot, and inspect curved surfaces in Autodesk 
 
 # Surface Modeling
 
+Use this folder on its own. Each guide includes the Fusion operations, what to inspect, and how to respond to a failed check. External links in the tutorial index are optional attribution. In Fusion, use command search (S) if a named command is absent from the current toolbar. Select the appropriate Design tab or enter the Form environment first.
+
 Start by identifying what must survive an edit. It may be the mating plane, a silhouette, a measured section, a crease, or a reflection across a seam. Establish whether the result is an open skin, closed solid, or wall of specified thickness, and which side may move. Use the actual part geometry and specified tolerances for fit. A canvas is useful for shape intent.
 
 | Modeling decision | Read |

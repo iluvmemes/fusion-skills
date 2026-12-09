@@ -1,19 +1,17 @@
-# Technique or modeling problem
+# Write a technique that works offline
 
-Identify the video title, creator, and source URL. Link directly to the timestamps for the decision and the result. Use your own words.
+## Starting geometry and decision
 
-## Starting geometry and goal
+Name the Fusion environment, body type, reference geometry, units, protected dimensions and intended result. State when another operation would be a better choice. For a reproducible worked build, supply the actual sketch inputs or an original bundled model. Identify dimensions you assumed.
 
-What shape or defect is visible? Which boundaries, interfaces, or silhouettes need to stay fixed?
+## Procedure
 
-## Modeling decision
+Name the command, selection order, geometry to select, and direction or numeric options that change the outcome. Describe what a correct preview looks like. When an illustrated choice matters, describe the deciding feature in words or include an original local illustration.
 
-What did the creator change, and in which Fusion workspace? Record the relevant inputs, such as profiles, rails, patch boundaries, or T-Spline edges. Capture the reason given and identify any rationale you inferred.
+## Verification and recovery
 
-## Quality check and limitations
+Give an observable pass condition and an observation that would fail it. Identify the section, datum, viewing direction or measurement involved. State what to change first on failure and which protected geometry to recheck. Record the actual Fusion version and measured result for a performed test. Clearly label a suggested check or a result reported only by the creator.
 
-How did the creator inspect the result? Describe what the inspection showed, any defect still visible, and the conditions that could make the technique unsuitable elsewhere.
+## Attribution
 
-## Independent test, if performed
-
-Record the test geometry, Fusion version if known, and observed result. Leave this section out if the technique has only been observed in the tutorial.
+Record the creator, lesson, timestamp or chapter, and source URL in the bundled tutorial index. Write the explanation in your own words. Keep externally hosted drawings and transcripts out of the procedure. Before accepting the guide, hide the source index and try to identify the inputs, perform the operation and distinguish a good outcome from a plausible bad one using only the package.

@@ -9,3 +9,7 @@ Run [fusion_geometry_checks.py](fusion_geometry_checks.py) as a Python script in
 | Can a valid solid still have the wrong wall? | Two hollow cylinders had 5 mm outer radius and different bores. Their mid-height sections gave walls of 1.5 mm and 1.3 mm. Both were solids. Copying just a cylindrical side produced a surface body. |
 
 The script asserts these results using Fusion's geometry and measurement APIs. The cases exercise the diagnostic measurements. They do not execute the Loft, Mirror, or Thicken feature commands, certify G2 continuity on curved faces, or reproduce a tutorial part. Both wall results are radial measurements appropriate to concentric cylinders. For freeform walls, select sections and measurement directions appropriate to the local surface.
+
+## Offline skill package
+
+Run `python tests/check_offline_skill.py` from the repository. The check copies only the installable folder into a temporary directory, resolves relative Markdown links, images and heading fragments, and flags external URLs outside the attribution index. It makes no network requests. It does not verify the modeling behavior described in prose. For that, use the guides without the index and try a passing and a failing geometry case. The pull request workflow runs the package check on relevant changes.
