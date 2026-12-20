@@ -1,9 +1,15 @@
 ---
 name: fusion-product-reconstruction
-description: Reverse-engineer products and individual parts in Autodesk Fusion from meshes, photos and measurements. Use to choose construction methods, plan shared surfaces and openings, decide where extra spline segments or support loops earn their place, and trace defects to the controlling feature.
+description: Reverse-engineer products and individual parts in Autodesk Fusion from meshes, scans, photos and measurements. Includes local Sculta analysis, candidate testing and translation into editable Fusion features. Use to choose construction methods, plan shared surfaces and openings, decide where extra spline segments or support loops earn their place, and trace defects to the controlling feature.
 ---
 
 # Reconstruct a product in Fusion
+
+## Survey before choosing a tool
+
+Define the deliverable and the change it should support. Establish datums, source layers, physical creases, shared spans, openings, narrow sections and installed mates. Identify source defects before fitting. Mark what is observed, measured, inferred or unresolved. Record protected interfaces and reserve independent checks. Ask for missing measurements where hidden geometry affects the decision.
+
+Use Fusion directly for well-defined features. Use the [local Sculta workflow](references/sculta-workflow.md) for uncertain source geometry, interacting surfaces, repeated failed edits or independent verification. A single disputed return may need only a local study. For an unfamiliar assembly check overall coverage and interference before polishing isolated highlights.
 
 ## Choose the parent
 
@@ -31,12 +37,18 @@ Start with the simplest form you can adjust predictably. If changing one bend re
 
 [Choose the direction and placement](references/feature-order.md#where-to-add-control), then test the intended adjustment. Follow its effect to both ends, including distant corners and mates. Keep the addition when it makes the target easier to shape and preserves required fit and reflection flow. See [a worked comparison](references/decision-cases.md#an-edge-roll-beside-a-broad-panel).
 
+## Compare alternatives and transfer the design
+
+When the next result cannot change the trial plan, batch a few reversible alternatives against the same baseline. Check [shape, reflections, seams, fit and editability](references/comparison.md). Record failed trials and ambiguous readings. Keep the accepted state when a better score hides a worse outcome.
+
+For a studied form, use the [Fusion handoff](references/fusion-translation.md) to translate each region into native features. Keep the original and the accepted correction distinct. Preserve the physical relationships that made the trial work.
+
 ## Locate the edit
 
 Start at the finished end of the timeline with mates visible. Compare the last sound state with the first faulty one. Revert a failed trial locally. Correct an earlier error at its owner and roll forward, preserving healthy dependents. Test old workarounds individually after the correction. See [inspection and timeline repair](references/inspection-and-repair.md).
 
 ## Verify the result
 
-Repeat the original failing check on the finished assembly. Follow the whole grazing highlight, compare edges across the split, or measure the gap at the lip and working depth as the brief requires. Use the least expensive check that answers the question. Name meaningful parameters, group accepted features by purpose and confirm any requested revision.
+Repeat the original failing check on the finished assembly. Follow the whole grazing highlight, compare edges across the split, or measure the gap at the lip and working depth as the brief requires. Use the least expensive check that answers the question. For editable work, [test a meaningful parameter change](references/fusion-translation.md#prove-the-edit) when authorized and restore nominal values. Name meaningful parameters, group accepted features by purpose and confirm any requested revision.
 
 The [worked cases](references/decision-cases.md) exercise the choices. The [supporting notes](references/tutorials.md) separate demonstrated operations, construction judgments and project evidence.
